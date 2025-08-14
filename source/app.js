@@ -16,7 +16,11 @@ export default function App({ name = 'Stranger' }) {
 			Dimmed Red
 		</Text>
 
-		<Box borderStyle={"round"} margin={2} padding={0} borderColor="cyanBright" borderRightColor="red" borderLeftColor={"red"}>
+		<Box borderStyle={"round"}
+			margin={3} padding={0}
+			borderColor="cyanBright"
+			borderRightColor="red"
+			borderLeftColor={"red"}>
 			<Text>This is a box with margin with a little bit of padding</Text>
 		</Box>
 
